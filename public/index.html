@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REAL TIME CHAT APPLICATION</title>
+    <script src="/socket.io/socket.io.js"></script>
+    <link rel="stylesheet" href="/CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.2/font/bootstrap-icons.css">
+</head>
+<body>
+    <div class="chat-container">
+        <h2>REAL TIME CHAT APPLICATION</h2>
+        <div id="chatMessages" class="chatMessages">
+            <p class="welcome">welcome to out chat room</p>
+        </div>
+        <div class="chat-input">
+            <div class="input-wrapper">
+                <i class="bi bi-emoji-smile-fill"></i>
+                <input type="text" name="message" id="message" 
+                    placeholder="Enter your message...">
+            </div>
+            <button onclick="sendMessage()">
+                <i class="bi bi-send"></i>
+                Send</button>
+        </div>
+    </div>
+</body>
+<!-- link javascript -->
+ <script src="/JS/script.js"></script>
+</html>
